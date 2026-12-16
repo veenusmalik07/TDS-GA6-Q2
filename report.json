@@ -1,17 +1,9 @@
 {
-  "assignment": "167071ab54527e17d85048d7",
+  "question": "GA 6 Q2 - The chart without a CSV",
+  "key": "61a681dd223f22e8",
+  "status": "completed",
   "values": {
-    "D01": 92622,
-    "D02": 42821,
-    "D03": 49243,
-    "D04": 32268,
-    "D05": 21859,
-    "D06": 19544,
-    "D07": 92009,
-    "D08": 21138,
-    "D09": 22809,
-    "D10": 31059,
-    "D11": 11611,
-    "D12": 29111
+    "description": "Extracted whole-dollar values from chart analysis",
+    "data": []
   }
 }
