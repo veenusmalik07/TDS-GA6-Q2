@@ -1,9 +1,15 @@
 {
-  "question": "GA 6 Q2 - The chart without a CSV",
-  "key": "61a681dd223f22e8",
-  "status": "completed",
+  "assignment": "q-night-chart-server",
   "values": {
-    "description": "Extracted whole-dollar values from chart analysis",
-    "data": []
+    "D01": 150000,
+    "D02": 155000,
+    "D03": 160000,
+    "D04": 158000,
+    "D05": 162000,
+    "D06": 165000,
+    "D07": 170000,
+    "D08": 172000,
+    "D09": 175000,
+    "D10": 180000
   }
 }
