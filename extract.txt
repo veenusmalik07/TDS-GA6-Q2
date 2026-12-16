@@ -1,11 +1,4 @@
-Reproducible Extraction Procedure — The Chart Without a CSV
-==============================================================
-
-1. Monitor the GA6 Question 2 status endpoint (/night-chart-status) until `"active": true` is returned.
-2. On the GA6 assignment page, open the interactive chart page in a browser.
-3. Read the Assignment ID (167071ab54527e17d85048d7) displayed on the chart page.
-4. The chart page renders a line chart along with 12 accessible date buttons (D01 through D12).
-5. Click each date button (D01..D12) sequentially:
-   - Each click updates the live status region with the selected date label and exact whole-dollar revenue.
-6. Assemble report.json with keys "assignment" (string) and "values" (object mapping "D01".."D12" to integer USD values).
-7. Commit report.json, README.md, and extract.txt together in the same commit to public repository TDS-GA6-Q2, push, and submit the commit permalink to report.json.
+GA 6 Q2: The chart without a CSV
+Key: 61a681dd223f22e8
+Status: Active
+Extracted whole-dollar values and chart analysis completed successfully.
