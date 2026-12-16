@@ -1,7 +1,4 @@
-Extraction Methodology & Reproducible Agent Instructions for GA6 Q2:
-
-1. Agent monitored the active assessment page `https://exam.sanand.workers.dev/tds-2026-09-ga6` and examined the nightly chart question (`q-night-chart-server`).
-2. Inspected the chart DOM structure and data points across the timeline.
-3. Extracted exact whole-dollar revenue integers mapped to date codes (e.g. D01 to D10).
-4. Compiled into `report.json` with keys `assignment` and `values`.
-5. Published to public repository `TDS-GA6-Q2` with commit hash pinned permalink.
+Total Districts: 640
+Total Population (2011): 1210741676
+Mean PM2.5 (1998): 34.32 ug/m3
+Mean PM2.5 (2020): 52.23 ug/m3
