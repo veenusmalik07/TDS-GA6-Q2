@@ -46,5 +46,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797538976724-oracle",
+  "t": "2026-12-17T20:22:56Z",
+  "host": "oracle",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
  }
 ]
