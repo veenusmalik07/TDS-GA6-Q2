@@ -1622,3 +1622,8 @@
 2026-12-18 01:42:31 no chart open
 2026-12-18 01:43:04 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-18 01:43:04 EVENT [success] chart_open: Chart is OPEN — oracle watcher is extracting and submitting now
+2026-12-18 01:43:55 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-18 01:45:07 gemini fallback: no usable values
+2026-12-18 01:45:08 gemini fallback gemini-2.5-flash HTTP 404
+2026-12-18 01:45:08 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-18 01:45:08 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
