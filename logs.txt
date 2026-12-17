@@ -1,0 +1,2 @@
+2026-12-17 11:45:39 [oracle] polling /night-chart-status every 30s for 86400s
+2026-12-17 11:45:40 EVENT [info] started: Watcher started on oracle: checking every 30s
