@@ -3117,3 +3117,6 @@
 2026-12-18 11:43:38 no chart open
 2026-12-18 11:44:09 no chart open
 2026-12-18 11:44:40 no chart open
+2026-12-18 11:45:12 no chart open
+2026-12-18 11:45:42 poll window ended
+2026-12-18 11:45:42 EVENT [warn] stopped: Watcher on oracle reached the end of its window and stopped
