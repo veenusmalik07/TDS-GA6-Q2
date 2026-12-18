@@ -3168,3 +3168,12 @@
 2026-12-18 12:07:07 no chart open
 2026-12-18 12:07:22 [oracle] polling /night-chart-status every 30s for 86400s
 2026-12-18 12:07:22 EVENT [info] started: Watcher started on oracle: checking every 30s
+2026-12-18 12:07:25 no chart open
+2026-12-18 12:07:55 no chart open
+2026-12-18 12:08:26 no chart open
+2026-12-18 12:08:57 no chart open
+2026-12-18 12:09:28 no chart open
+2026-12-18 12:09:59 no chart open
+2026-12-18 12:10:29 no chart open
+2026-12-18 12:10:54 [oracle] polling /night-chart-status every 30s for 86400s
+2026-12-18 12:10:54 EVENT [info] started: Watcher started on oracle: checking every 30s
