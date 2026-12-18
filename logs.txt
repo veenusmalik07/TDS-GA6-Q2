@@ -4919,3 +4919,5 @@
 2026-12-19 02:50:12 gemini fallback error: TimeoutError
 2026-12-19 02:50:15 gemini fallback (gemini-3.5-flash-lite): 6 dates
 2026-12-19 02:50:15 after fallback: 6 dates
+2026-12-19 02:50:18 graded: 0/12 exact, best mark 0
+2026-12-19 02:50:18 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
