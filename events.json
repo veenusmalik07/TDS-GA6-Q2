@@ -150,5 +150,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 oracle watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797628681920-oracle",
+  "t": "2026-12-18T21:18:01Z",
+  "host": "oracle",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
  }
 ]
