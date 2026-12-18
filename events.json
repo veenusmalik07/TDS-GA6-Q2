@@ -110,5 +110,13 @@
   "level": "warn",
   "kind": "stopped",
   "text": "Watcher on oracle reached the end of its window and stopped"
+ },
+ {
+  "id": "1797574561230-oracle",
+  "t": "2026-12-18T06:16:01Z",
+  "host": "oracle",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on oracle: checking every 30s"
  }
 ]

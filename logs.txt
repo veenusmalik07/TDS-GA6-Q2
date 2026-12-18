@@ -3120,3 +3120,5 @@
 2026-12-18 11:45:12 no chart open
 2026-12-18 11:45:42 poll window ended
 2026-12-18 11:45:42 EVENT [warn] stopped: Watcher on oracle reached the end of its window and stopped
+2026-12-18 11:46:01 [oracle] polling /night-chart-status every 30s for 86400s
+2026-12-18 11:46:01 EVENT [info] started: Watcher started on oracle: checking every 30s
