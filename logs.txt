@@ -4921,3 +4921,24 @@
 2026-12-19 02:50:15 after fallback: 6 dates
 2026-12-19 02:50:18 graded: 0/12 exact, best mark 0
 2026-12-19 02:50:18 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
+2026-12-19 02:50:51 chart is OPEN (best so far 0, attempt 3/8)
+2026-12-19 02:51:27 saved page dump 20261219-025127 on this server
+2026-12-19 02:51:27 gemini digits error: ModuleNotFoundError
+2026-12-19 02:51:27 digit images: 12; tesseract read 0, claude read 0
+2026-12-19 02:51:27 D01: no reading fits bucket 6.0: []
+2026-12-19 02:51:27 D02: no reading fits bucket 10.0: []
+2026-12-19 02:51:27 D03: no reading fits bucket 11.0: []
+2026-12-19 02:51:27 D04: no reading fits bucket 9.0: []
+2026-12-19 02:51:27 D05: no reading fits bucket 8.0: []
+2026-12-19 02:51:27 D06: no reading fits bucket 11.0: []
+2026-12-19 02:51:27 D07: no reading fits bucket 14.0: []
+2026-12-19 02:51:27 D08: no reading fits bucket 15.0: []
+2026-12-19 02:51:27 D09: no reading fits bucket 17.0: []
+2026-12-19 02:51:27 D10: no reading fits bucket 6.0: []
+2026-12-19 02:51:27 D11: no reading fits bucket 3.0: []
+2026-12-19 02:51:27 D12: no reading fits bucket 17.0: []
+2026-12-19 02:51:27 direct extraction: data=0, tooltip=0, script=0, text=0 -> data
+2026-12-19 02:51:27 extraction incomplete (assignment='c97566e94e913dd0936d2000', 0/12 dates); trying LLM fallback
+2026-12-19 02:51:55 gemini fallback: no usable values
+2026-12-19 02:51:57 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-19 02:51:57 after fallback: 6 dates
