@@ -4947,3 +4947,24 @@
 2026-12-19 02:52:01 EVENT [warn] agent_start: 3 attempts failed - Claude agent is working on it alone (one try only)
 2026-12-19 02:52:03 agent: skipped (no Claude token or no saved page)
 2026-12-19 02:52:03 EVENT [error] agent_failed: Claude agent could not produce a checked answer; it will not be called again for this chart (normal retries continue)
+2026-12-19 02:52:36 chart is OPEN (best so far 0, attempt 4/8)
+2026-12-19 02:53:12 saved page dump 20261219-025312 on this server
+2026-12-19 02:53:12 gemini digits error: ModuleNotFoundError
+2026-12-19 02:53:12 digit images: 12; tesseract read 0, claude read 0
+2026-12-19 02:53:12 D01: no reading fits bucket 6.0: []
+2026-12-19 02:53:12 D02: no reading fits bucket 10.0: []
+2026-12-19 02:53:12 D03: no reading fits bucket 11.0: []
+2026-12-19 02:53:12 D04: no reading fits bucket 9.0: []
+2026-12-19 02:53:12 D05: no reading fits bucket 8.0: []
+2026-12-19 02:53:12 D06: no reading fits bucket 11.0: []
+2026-12-19 02:53:12 D07: no reading fits bucket 14.0: []
+2026-12-19 02:53:12 D08: no reading fits bucket 15.0: []
+2026-12-19 02:53:12 D09: no reading fits bucket 17.0: []
+2026-12-19 02:53:12 D10: no reading fits bucket 6.0: []
+2026-12-19 02:53:12 D11: no reading fits bucket 3.0: []
+2026-12-19 02:53:12 D12: no reading fits bucket 17.0: []
+2026-12-19 02:53:12 direct extraction: data=0, tooltip=0, script=0, text=0 -> data
+2026-12-19 02:53:12 extraction incomplete (assignment='c97566e94e913dd0936d2000', 0/12 dates); trying LLM fallback
+2026-12-19 02:54:09 gemini fallback: no usable values
+2026-12-19 02:54:11 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-19 02:54:11 after fallback: 6 dates
