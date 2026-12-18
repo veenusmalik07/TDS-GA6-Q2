@@ -182,5 +182,13 @@
   "level": "warn",
   "kind": "agent_start",
   "text": "3 attempts failed - Claude agent is working on it alone (one try only)"
+ },
+ {
+  "id": "1797628923638-oracle",
+  "t": "2026-12-18T21:22:03Z",
+  "host": "oracle",
+  "level": "error",
+  "kind": "agent_failed",
+  "text": "Claude agent could not produce a checked answer; it will not be called again for this chart (normal retries continue)"
  }
 ]
