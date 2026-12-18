@@ -190,5 +190,13 @@
   "level": "error",
   "kind": "agent_failed",
   "text": "Claude agent could not produce a checked answer; it will not be called again for this chart (normal retries continue)"
+ },
+ {
+  "id": "1797629053795-oracle",
+  "t": "2026-12-18T21:24:13Z",
+  "host": "oracle",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
  }
 ]
