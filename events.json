@@ -262,5 +262,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on oracle: checking every 30s"
+ },
+ {
+  "id": "1797715941304-oracle",
+  "t": "2026-12-19T21:32:21Z",
+  "host": "oracle",
+  "level": "success",
+  "kind": "chart_open",
+  "text": "Chart is OPEN \u2014 oracle watcher is extracting and submitting now"
  }
 ]
