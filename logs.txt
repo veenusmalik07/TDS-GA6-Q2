@@ -8184,3 +8184,10 @@
 2026-12-20 03:01:50 no chart open
 2026-12-20 03:02:21 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-20 03:02:21 EVENT [success] chart_open: Chart is OPEN — oracle watcher is extracting and submitting now
+2026-12-20 03:03:05 saved page dump 20261220-030305 on this server
+2026-12-20 03:03:33 digit images: 12; tesseract read 6, gemini read 12
+2026-12-20 03:03:33 D03: readings differ [('consensus', '92560'), ('llm', '92560'), ('tesseract', '256')] -> 92560
+2026-12-20 03:03:33 D06: readings differ [('consensus', '15938'), ('llm', '15938'), ('tesseract', '15956')] -> 15938
+2026-12-20 03:03:33 D08: readings differ [('consensus', '14636'), ('llm', '14636'), ('tesseract', '14656')] -> 14636
+2026-12-20 03:03:33 D11: readings differ [('consensus', '45960'), ('llm', '45960'), ('tesseract', '4596')] -> 45960
+2026-12-20 03:03:33 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
