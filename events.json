@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797539307249-oracle",
-  "t": "2026-12-17T20:28:27Z",
-  "host": "oracle",
-  "level": "error",
-  "kind": "attempt_failed",
-  "text": "Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
- },
- {
   "id": "1797539503828-oracle",
   "t": "2026-12-17T20:31:43Z",
   "host": "oracle",
@@ -478,5 +470,13 @@
   "level": "success",
   "kind": "done",
   "text": "Full mark recorded (score 1). Watcher stopped."
+ },
+ {
+  "id": "1797716347921-oracle",
+  "t": "2026-12-19T21:39:07Z",
+  "host": "oracle",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on oracle: checking every 30s"
  }
 ]
