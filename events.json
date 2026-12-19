@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797628921845-oracle",
-  "t": "2026-12-18T21:22:01Z",
-  "host": "oracle",
-  "level": "warn",
-  "kind": "agent_start",
-  "text": "3 attempts failed - Claude agent is working on it alone (one try only)"
- },
- {
   "id": "1797628923638-oracle",
   "t": "2026-12-18T21:22:03Z",
   "host": "oracle",
@@ -478,5 +470,13 @@
   "level": "success",
   "kind": "done",
   "text": "Full mark recorded (score 1). Watcher stopped."
+ },
+ {
+  "id": "1797716485699-oracle",
+  "t": "2026-12-19T21:41:25Z",
+  "host": "oracle",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on oracle: checking every 30s"
  }
 ]
