@@ -8194,3 +8194,5 @@
 2026-12-20 03:03:36 graded: 12/12 exact, best mark 1
 2026-12-20 03:03:36 EVENT [success] graded: Submitted 12 dates: 12/12 exact, best mark 1
 2026-12-20 03:03:37 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-20 03:03:55 [oracle] polling /night-chart-status every 30s for 86400s
+2026-12-20 03:03:55 EVENT [info] started: Watcher started on oracle: checking every 30s
