@@ -1,13 +1,5 @@
 [
  {
-  "id": "1798142818737-oracle",
-  "t": "2026-12-24T20:06:58Z",
-  "host": "oracle",
-  "level": "success",
-  "kind": "done",
-  "text": "Full mark recorded (score 1). Watcher stopped."
- },
- {
   "id": "1798142837430-oracle",
   "t": "2026-12-24T20:07:17Z",
   "host": "oracle",
@@ -478,5 +470,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on oracle: checking every 30s"
+ },
+ {
+  "id": "1798143614581-oracle",
+  "t": "2026-12-24T20:20:14Z",
+  "host": "oracle",
+  "level": "success",
+  "kind": "done",
+  "text": "Full mark recorded (score 1). Watcher stopped."
  }
 ]
