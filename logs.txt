@@ -138373,3 +138373,5 @@
 2026-12-29 21:29:56 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
 2026-12-29 21:30:16 [oracle] polling /night-chart-status every 30s for 86400s
 2026-12-29 21:30:16 EVENT [info] started: Watcher started on oracle: checking every 30s
+2026-12-29 21:30:26 full mark already recorded - nothing to do
+2026-12-29 21:30:26 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
